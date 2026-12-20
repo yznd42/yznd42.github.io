@@ -31,7 +31,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     optimization (PPO, GRPO, and OPD), offline learning (SFT and DPO),
     and statistical inference techniques, including truth discovery,
     weak supervision, and probabilistic inference.
-    Recent Work:
+    <br>Recent Work:
     <a href="">Reliability-Aware LLM Alignment (ICML'26)</a>,
     <a href="">Conflict-Aware Hallucination Mitigation (ICML'26)</a>, and
     <a href="">Multi-Teacher Distillation (ICLR'27)</a>.
@@ -47,7 +47,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     knowledge-intensive agentic workflows. These policies enable AI agents
     to determine when to continue reasoning, invoke external tools, or stop,
     reducing both premature termination and unnecessary computation.
-   Recent Work:
+   <br>Recent Work:
     <a href="">Adaptive Stopping in Agentic Reasoning (ICLR'27)</a> and
     <a href="">Ranking-Aware Retrieval Optimization (ICLR'27)</a>.
   </autocolor></li>
@@ -61,7 +61,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     that integrate quantum optimization, GPU-accelerated learning, and
     classical simulation to advance biomedical discovery through molecular
     dynamics, protein folding, and molecular docking.
- Recent Work:
+<br> Recent Work:
     <a href="">Non-Separable Quantum Wire Cutting (QCE'26)</a> and
     <a href="">Quantization-Aware Scientific Data Compression (IPDPS'26)</a>.
   </autocolor></li>
