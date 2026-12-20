@@ -33,8 +33,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     weak supervision, and probabilistic inference.
    </autocolor></li>
    <li><autocolor>Recent Work:
-    <a href="">Reliability-Aware LLM Alignment (ICML'26)</a>,
-    <a href="">Conflict-Aware Hallucination Mitigation (ICML'26)</a>, and
+    <a href="">Reliability-Aware LLM Alignment (ICML'26)</a> and
     <a href="">Multi-Teacher Distillation (ICLR'27)</a>.
   </autocolor></li>
 </ul>
