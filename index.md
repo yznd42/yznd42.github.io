@@ -33,8 +33,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     weak supervision, and probabilistic inference.
    </autocolor></li>
    <li><autocolor>Recent Work:
-    <a href="">Reliability-Aware LLM Alignment (ICML'26)</a> and
-    <a href="">Multi-Teacher Distillation (ICLR'27)</a>.
+    <a href="">Reliability-Aware LLM Alignment (ICML'26)</a>, <a href="">Multi-Teacher Distillation (ICLR'27)</a>.
   </autocolor></li>
 </ul>
 
@@ -50,7 +49,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
   </autocolor></li>
    <li><autocolor>
    Recent Work:
-    <a href="">Adaptive Stopping in Agentic Reasoning (ICLR'27)</a> and
+    <a href="">Adaptive Stopping in Agentic Reasoning (ICLR'27)</a>, 
     <a href="">Ranking-Aware Retrieval Optimization (ICLR'27)</a>.
   </autocolor></li>
 </ul>
@@ -65,7 +64,7 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
     dynamics, protein folding, and molecular docking.
   </autocolor></li>
    <li><autocolor> Recent Work:
-    <a href="">Non-Separable Quantum Wire Cutting (QCE'26)</a> and
+    <a href="">Non-Separable Quantum Wire Cutting (QCE'26)</a> , 
     <a href="">Quantization-Aware Scientific Data Compression (IPDPS'26)</a>.
   </autocolor></li>
 </ul>
