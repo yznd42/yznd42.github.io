@@ -25,12 +25,11 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
 
 <ul style="margin:0 0 5px;">
   <li><autocolor>
-    Develop data-centric post-training systems for LLMs and VLMs that derive
-    reliable supervision from noisy, conflicting, and heterogeneous human-
-    and model-generated feedback. These systems integrate on-policy
-    optimization (PPO, GRPO, and OPD), offline learning (SFT and DPO),
-    and statistical inference techniques, including truth discovery,
-    weak supervision, and probabilistic inference.
+    Develop data-centric post-training systems for LLMs and VLMs that derive reliable supervision from noisy, conflicting, and heterogeneous human- and model-generated feedback. These systems integrate on-policy optimization (PPO, GRPO, and OPD), offline learning (SFT and DPO), and statistical inference techniques, including truth discovery, weak supervision, and probabilistic inference.
+    <strong>Recent Work:</strong>
+    Multi-Teacher Distillation <a href=""><strong>[ICLR'27]</strong></a>,
+    Reliability-Aware LLM Alignment <a href=""><strong>[ICML'26]</strong></a>, and
+    Conflict-Aware Hallucination Mitigation <a href=""><strong>[ICML'26]</strong></a>.
   </autocolor></li>
 </ul>
 
@@ -38,11 +37,10 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
 
 <ul style="margin:0 0 5px;">
   <li><autocolor>
-    Design uncertainty- and utility-aware reasoning policies that dynamically
-    allocate test-time computation across token generation, tool use, and
-    knowledge-intensive agentic workflows. These policies enable AI agents
-    to determine when to continue reasoning, invoke external tools, or stop,
-    reducing both premature termination and unnecessary computation.   
+    Design uncertainty- and utility-aware reasoning policies that dynamically allocate test-time computation across token generation, tool use, and knowledge-intensive agentic workflows. These policies enable AI agents to determine when to continue reasoning, invoke external tools, or stop, reducing both premature termination and unnecessary computation.
+    <strong>Recent Work:</strong>
+    Adaptive Stopping in Agentic Reasoning <a href=""><strong>[ICLR'27]</strong></a> and
+    Ranking-Aware Retrieval Optimization <a href=""><strong>[ICLR'27]</strong></a>.
   </autocolor></li>
 </ul>
 
@@ -50,13 +48,12 @@ We currently has multiple fully funded Research Assistant (RA) openings for [Ph.
 
 <ul style="margin:0 0 5px;">
   <li><autocolor>
-    Build scalable hybrid QPU–GPU systems using IBM Quantum and NVIDIA CUDA-Q
-    that integrate quantum optimization, GPU-accelerated learning, and
-    classical simulation to advance biomedical discovery through molecular
-    dynamics, protein folding, and molecular docking.
+    Build scalable hybrid QPU–GPU systems using IBM Quantum and NVIDIA CUDA-Q that integrate quantum optimization, GPU-accelerated learning, and classical simulation to advance biomedical discovery through molecular dynamics, protein folding, and molecular docking.
+    <strong>Recent Work:</strong>
+    Non-Separable Quantum Wire Cutting <a href=""><strong>[QCE'26]</strong></a> and
+    Quantization-Aware Scientific Data Compression <a href=""><strong>[IPDPS'26]</strong></a>.
   </autocolor></li>
 </ul>
-
 
 For a comprehensive list of the research papers, please visit my <a href="https://scholar.google.com/citations?user=egeD-DMAAAAJ">Google Scholar profile</a>.
   
